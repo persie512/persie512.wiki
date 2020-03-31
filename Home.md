@@ -8,7 +8,7 @@ Streaming services are great if you like watching movies and you spend a lot of 
  
 ![Watch the greatest movies from the comfort of your own home with this amazing app!](https://i.imgur.com/I8lP6d5.png)
 
-So, what does YesMovies offers? First thing first, the app allows you to watch movies, lots and lots of movies. Not to mention that the online library of the app also has a wide variety of tv shows including those original series that are exclusive to Netflix. All you have to do is type in the name of the movie that you want to watch and then choose the resolution. You can also download the movies and watch them in offline mode. More detail at [Mobdro at apkafe](https://apkafe.com/product/mobdro/)
+So, what does YesMovies offers? First thing first, the app allows you to watch movies, lots and lots of movies. Not to mention that the online library of the app also has a wide variety of tv shows including those original series that are exclusive to Netflix. All you have to do is type in the name of the movie that you want to watch and then choose the resolution. You can also download the movies and watch them in offline mode. More detail at **[Mobdro at apkafe](https://apkafe.com/product/mobdro/)**
  
 So, if you are looking for an alternative solution to watch movies, check out this app and don’t forget to follow us for many more great recommendations! 
 
